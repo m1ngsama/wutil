@@ -4,6 +4,11 @@ Lightweight, privacy-focused web tools that run entirely in the browser.
 
 Production: <https://wutil.m1ng.space>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/home-dark.webp">
+  <img src=".github/assets/home-light.webp" alt="The wutil home page: a search box, category filters and the list of tools">
+</picture>
+
 ## Tools
 
 - Password Generator
@@ -21,6 +26,11 @@ Production: <https://wutil.m1ng.space>
 - Date Calculator
 - Image Converter
 - PDF Merger
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/json-dark.webp">
+  <img src=".github/assets/json-light.webp" alt="The JSON Formatter with minified input on the left and the formatted output on the right" width="720">
+</picture>
 
 ## Privacy
 
