@@ -35,7 +35,8 @@
     "eslint": "^9.39.2",
     "eslint-config-next": "^16.3.5",
     "tailwindcss": "^4.2.4",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@12.30.1"
 }
