@@ -39,10 +39,10 @@ Tool inputs are processed in the browser and never uploaded to a wutil server. T
 ## Development
 
 ```bash
-npm install
-npm run dev
-npm run check     # lint, typecheck, unit tests
-npm run test:e2e  # build, then Playwright against the static export
+pnpm install
+pnpm dev
+pnpm check        # lint, typecheck, unit tests
+pnpm test:e2e     # build, then Playwright against the static export
 ```
 
 Product and visual guidance live in [PRODUCT.md](PRODUCT.md) and [DESIGN.md](DESIGN.md).
